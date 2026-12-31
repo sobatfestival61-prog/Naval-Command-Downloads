@@ -1,16 +1,16 @@
-# Naval Command
+# Broadside Command
 
 A turn-based naval strategy game with Arcade and Survival modes. Choose a fleet, appoint an admiral and take command.
 
-## Playtest 0.5.4 · Main battery audio
+## Playtest 0.5.5
 
-| Download | How to play |
+Broadside Command 0.5.5 brings the new title screen and updated menus to Windows and Android. Formerly Naval Command.
+
+| Download | Installation |
 | --- | --- |
-| [Android phone or tablet · ARM64 APK](https://github.com/sobatfestival61-prog/Naval-Command-Downloads/releases/download/v0.5.4/NavalCommand-Android-0.5.4.apk) | Download the APK and open it on your device. Existing 0.5.3 players can install it over their current version. |
-| [Windows · x64 ZIP](https://github.com/sobatfestival61-prog/Naval-Command-Downloads/releases/download/v0.5.4/NavalCommand-Windows-0.5.4.zip) | Extract everything, then open **Naval Command.exe**. Keep the PCK file beside it. No Godot installation is needed. |
+| [Android ARM64 APK](https://github.com/sobatfestival61-prog/Naval-Command-Downloads/releases/download/v0.5.5/BroadsideCommand-Android-0.5.5.apk) | Open the APK on your phone or tablet. If you have Naval Command 0.5.4, install over it to retain your local data. |
+| [Windows x64 ZIP](https://github.com/sobatfestival61-prog/Naval-Command-Downloads/releases/download/v0.5.5/BroadsideCommand-Windows-0.5.5.zip) | Extract everything into a new folder and open **Broadside Command.exe**. Keep Broadside Command.pck beside it. Godot is not required. |
 
-These are early test builds. Android uses a test signing certificate and the Windows executable is unsigned. Download only from this repository. The ZIP and TAR archives GitHub labels “Source code” contain this page only.
+These are playtest builds. Windows is unsigned and Android uses the same test signing certificate as 0.5.4. GitHub's automatic source archives contain only the downloads page.
 
 **First battle** — Pick Arcade, then Fleet Annihilation. Choose a nation, use the 100 RP fleet budget, select your flagship and admiral, then try Auto Deploy.
-
-[Release notes and file checksums](https://github.com/sobatfestival61-prog/Naval-Command-Downloads/releases/tag/v0.5.4)
